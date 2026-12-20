@@ -1,0 +1,13 @@
+**/INFANTRY_POSES/
+**/_backups/
+*.hva
+*.HVA
+*.bak
+*.blend*
+*.zip
+*.7z
+.env
+config.toml
+**/viewmodels/
+**/VIEWMODELS/
+**/FIRST_PERSON/

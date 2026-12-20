@@ -1,0 +1,6 @@
+*.vxl binary
+*.glb binary
+*.json -text
+*.md -text
+*.csv -text
+*.html -text
