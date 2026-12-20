@@ -2,6 +2,13 @@
 
 [中文](#zh) · [English](#en) · [游戏 / Game](https://github.com/xcjk-tofuture/RedShift-5D) · [模型索引 / Viewer](index.html) · [清单 / CSV](index.csv) · [署名与使用条款 / Terms](LICENSE.md)
 
+<p align="center">
+  <a href="showcase-base.webp"><img src="showcase-base.webp" alt="盟军基地与地形 / Allied base and terrain" width="49%"></a>
+  <a href="showcase-infantry.webp"><img src="showcase-infantry.webp" alt="步兵与装备 / Infantry and equipment" width="49%"></a>
+</p>
+
+<p align="center">点击放大 · 压缩预览，精度以原模型为准<br>Click to enlarge · Compressed previews. Open the source models for full detail.</p>
+
 <a id="zh"></a>
 ## 为红移 5D 制作与整理
 
