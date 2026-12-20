@@ -5,9 +5,6 @@ ATESLA,建筑,assets_3d_parts/ATESLA/BODY.vxl,65963,4f8c4f0296385df39c34f3eb36eb
 ATESLA,建筑,assets_3d_parts/ATESLA/PART_01.vxl,29194,55b21d8ef6408c178db19fba9b9861aeff506659f1ec85ccfa915b2472c0d71a,Buildings,31 × 29 × 30 voxels,31,VXL,
 BORIS,人物,assets_3d/BORIS.vxl,1010791,4cfc79fa2f05102083b9dbb198b5170ba6d90e9d5948eb9c2491007d1d756f48,Characters,21 parts · 15.94 × 12.45 × 25.57 model units,192,CAST255 static,70 × 50 × 38 | 76 × 54 × 46 | 79 × 81 × 69 | 28 × 29 × 30 | 48 × 53 × 55 | 40 × 37 × 69 | 35 × 41 × 75 | 34 × 52 × 23 | 32 × 27 × 15 | 42 × 44 × 63 | 30 × 31 × 49 | 21 × 23 × 22 | 40 × 37 × 69 | 35 × 41 × 75 | 34 × 52 × 23 | 32 × 27 × 15 | 42 × 44 × 63 | 30 × 31 × 49 | 21 × 23 × 22 | 13 × 148 × 35 | 10 × 21 × 32
 BRUTE,人物,assets_3d/BRUTE.vxl,2001577,eaf6c57232bce773f1ce340131b442d71a222e191ce5ce30f9164f4f86166a95,Characters,19 parts · 16.13 × 31.10 × 33.39 model units,192,CAST255 static,109 × 57 × 47 | 103 × 59 × 55 | 150 × 87 × 78 | 32 × 33 × 36 | 59 × 66 × 59 | 56 × 55 × 85 | 52 × 58 × 91 | 50 × 60 × 28 | 48 × 31 × 18 | 70 × 74 × 104 | 67 × 66 × 83 | 43 × 48 × 50 | 56 × 55 × 85 | 52 × 58 × 91 | 50 × 60 × 28 | 48 × 31 × 18 | 70 × 74 × 104 | 67 × 66 × 83 | 43 × 48 × 50
-B_EINST_LAB,建筑,assets_3d/B_EINST_LAB.vxl,234726,9ea81d6c5876e21133cbff4a0226ac6a46967a84406f4118310113f1870e043d,Buildings,70 × 96 × 60 voxels,96,VXL,
-B_HOUSER01,建筑,assets_3d/B_HOUSER01.vxl,260212,f08d673b1bcbe349bc613dfdcb4a167425f769fd21f246f6803a579d86332a98,Buildings,96 × 75 × 58 voxels,96,VXL,
-B_HOUSER02,建筑,assets_3d/B_HOUSER02.vxl,220672,3241bb01d58ca54e49b8a250d3e905eaea11b4f6dd09d753820ed0c73ad837d9,Buildings,80 × 96 × 84 voxels,96,VXL,
 CAAIRP,建筑,assets_3d/CAAIRP.vxl,542937,b5cd6746f07499843aaefd145a59a65ba06ea8961d710dac5e6134b3d76aebbd,Buildings,143 × 145 × 148 voxels,128,VXL,
 CAARMY01,建筑,assets_3d/CAARMY01.vxl,388456,9d0a7371423e9991db627d52c770854ee792d947128905fdc0a659c124628d73,Buildings,122 × 89 × 44 voxels,122,VXL,
 CAARMY02,建筑,assets_3d/CAARMY02.vxl,266848,b03a5ac88b7bc620efd31180f11780a2a7d9992b18b45fabec464783d469b703,Buildings,96 × 92 × 44 voxels,96,VXL,
@@ -702,16 +699,10 @@ GGI,人物,assets_3d/GGI.vxl,79669,43e63be22813d232ff67218f13ce46c18d50d56b4f1f7
 GGI,人物,assets_3d/GGI_DEPLOYED.vxl,309041,0e1f9e665383b8f63945e32fa845669b91cbf5c9df2fb1090ac5ab1f4c78c89c,Characters,96 × 96 × 62 voxels,96,VXL,
 GHOST,人物,assets_3d/GHOST.vxl,525065,2bebd3e60538acefd1210ce3a968619123b8d8e6fffcd7d4938a5615900ee773,Characters,135 × 92 × 250 voxels,192,VXL,
 GTGCAN,建筑,assets_3d/GTGCAN.vxl,394820,bab4e434bd82c5e58d21055f08aba8a396aed131542263a7986cbfe42974f0da,Buildings,102 × 104 × 60 voxels,104,VXL,
-G_DESBLD1,建筑,assets_3d/G_DESBLD1.vxl,868833,c82d8eef1aca3559d4d607443d4edd53d00cd0643caa37c67e01f787f043157b,Buildings,91 × 91 × 96 voxels,96,VXL,
-G_DESTOWER,建筑,assets_3d/G_DESTOWER.vxl,30524,d97772e017de5d143c8dc71f53de1540bc6dc5432ba111ac3231951556950e02,Buildings,23 × 23 × 96 voxels,96,VXL,
-G_PETROLST,建筑,assets_3d/G_PETROLST.vxl,338527,cc485aa4d9f1ea89e79f710f606233f9fbea83c3b2f6cd8055f51157a048f470,Buildings,96 × 96 × 37 voxels,96,VXL,
-G_SMAAPP01,建筑,assets_3d/G_SMAAPP01.vxl,165430,262aba22737b5ad9d0507f624b7dd69af4df990c758cbe690af051b468669a25,Buildings,78 × 79 × 96 voxels,96,VXL,
-G_SMAOFF03,建筑,assets_3d/G_SMAOFF03.vxl,366037,8016df4db1b1c802cbda5a188cf6852163c9aef7da5aeb646b8f1c6689d0bffd,Buildings,96 × 43 × 66 voxels,96,VXL,
 INIT,人物,assets_3d/INIT.vxl,922634,ab8a13fc54ab2ac0e28b8a84499917b903de44deb51b88162b9b56901acfdab5,Characters,19 parts · 12.00 × 12.47 × 25.59 model units,192,CAST255 static,69 × 50 × 38 | 75 × 53 × 45 | 78 × 61 × 46 | 28 × 29 × 29 | 61 × 79 × 58 | 36 × 37 × 69 | 35 × 41 × 74 | 33 × 51 × 23 | 32 × 26 × 15 | 41 × 44 × 62 | 30 × 31 × 48 | 21 × 33 × 32 | 36 × 37 × 69 | 35 × 41 × 74 | 33 × 51 × 23 | 32 × 26 × 15 | 41 × 44 × 62 | 30 × 31 × 48 | 21 × 23 × 22
 IVAN,人物,assets_3d/IVAN.vxl,567707,6f499266836aab20e58a024c217532c63c7dbdd966be3e54b6270f96eb822b79,Characters,116 × 106 × 255 voxels,192,VXL,
 JUMPJET,人物,assets_3d/JUMPJET.vxl,751780,d3ca2b7f8bade21d5b02005455d2ce0f34d77cf6624334b7517b7d76ade18d6a,Characters,89 × 255 × 226 voxels,192,VXL,
 LUNR,人物,assets_3d/LUNR.vxl,1092393,07c800caa2deceb585e02e225dce37ee6f4413522e189a545b16e68be9f773e9,Characters,21 parts · 13.24 × 12.50 × 25.55 model units,192,CAST255 static,68 × 49 × 37 | 74 × 52 × 45 | 93 × 87 × 110 | 54 × 54 × 29 | 52 × 57 × 46 | 35 × 36 × 68 | 35 × 40 × 73 | 33 × 51 × 22 | 32 × 26 × 15 | 41 × 43 × 61 | 30 × 34 × 48 | 20 × 19 × 25 | 35 × 36 × 68 | 35 × 40 × 73 | 33 × 51 × 22 | 32 × 26 × 15 | 41 × 43 × 61 | 30 × 34 × 48 | 20 × 19 × 25 | 17 × 65 × 44 | 17 × 65 × 44
-MED_OFIC1,建筑,assets_3d/MED_OFIC1.vxl,95136,04629c16638697a3b5ea412017ddfe9e3743ca3c30002bf96b2929d39a2553a6,Buildings,47 × 47 × 96 voxels,96,VXL,
 MUMY,人物,assets_3d/MUMY.vxl,55252,681a79edadc0bba8aa4997a6898dc46538e78a0b139e26494a1925a022d57011,Characters,57 × 47 × 119 voxels,119,VXL,
 NABNKR,建筑,assets_3d/NABNKR.vxl,405555,6882608d2d2c8b968bd0939cb814a428c57e5fbd55505222d47d94fe57eb58eb,Buildings,96 × 96 × 55 voxels,96,VXL,
 NACLON,建筑,assets_3d/NACLON.vxl,806044,f574356544f661b146b27c99a9836e4336b1b5b0ec98f37d0ecfecb3229bea30,Buildings,120 × 112 × 117 voxels,120,VXL,
@@ -755,8 +746,6 @@ PENTGEN,人物,assets_3d/PENTGEN.vxl,369480,3fb490d1702ccb837fd81967544a6b37aff4
 PRES,人物,assets_3d/PRES.vxl,355199,c5a811d47bf9039bde2d59f39a46f676d8bef7c5bcd3ab402aff0fbafddaff30,Characters,81 × 90 × 250 voxels,192,VXL,
 PTROOP,人物,assets_3d/PTROOP.vxl,532926,48efe5b7828ce3ddfcbe110a2181420686777a1487c39c7b30c9c731c5f1d4b1,Characters,85 × 88 × 250 voxels,192,VXL,
 P_BRHUT,建筑,assets_3d/P_BRHUT.vxl,313483,cc6d44441d862733350a2a46c02deee9dee2591013b35b60e8b6e0db238d127c,Buildings,96 × 92 × 51 voxels,96,VXL,
-P_FARM_SILO,建筑,assets_3d/P_FARM_SILO.vxl,51559,6b75b2144f660fd6122e9af0014ac0ed50c63c7dd1bc5b7a9c372eb9bd0d2461,Buildings,39 × 43 × 96 voxels,96,VXL,
-P_WATERTOWER,建筑,assets_3d/P_WATERTOWER.vxl,173552,24fe0bf02a66ed420133f9c38db4785e80207c96561f9cccedce4cc9b46a0013,Buildings,55 × 56 × 96 voxels,96,VXL,
 RMNV,人物,assets_3d/RMNV.vxl,47780,f77664370bf313625b2c15ef630e7730a1b18e2bd371ac3599f3eb3264158fef,Characters,32 × 52 × 120 voxels,120,VXL,
 SEAL,人物,assets_3d/SEAL.vxl,525065,2bebd3e60538acefd1210ce3a968619123b8d8e6fffcd7d4938a5615900ee773,Characters,135 × 92 × 250 voxels,192,VXL,
 SHK,人物,assets_3d/SHK.vxl,123058,8fd0ec41ca96ee1d130fb27e8b16af6620ad95a81dddf99df0bd1de5964a3eec,Characters,47 × 51 × 97 voxels,97,VXL,
@@ -766,7 +755,6 @@ SPY,人物,assets_3d/SPY.vxl,358096,95489f2a99b27ef286413ecfec0b898b4501bcc84f1f
 SSRV,人物,assets_3d/SSRV.vxl,45367,bbbc3f840c3e1d32bb0a3005de388f56796a453bc0cc94aab2cf44468fe21d4f,Characters,31 × 50 × 119 voxels,119,VXL,
 STLN,人物,assets_3d/STLN.vxl,54095,4d30e63c8d52b357f7ff93278d8727fe82c5b2d40962b891483d13f7b9a21ba8,Characters,56 × 45 × 119 voxels,119,VXL,
 TANY,人物,assets_3d/TANY.vxl,419598,238ccb7e2ec2d4b4aedfcf373f1c5c33b9ba2435a1af0979d91de7299dec483b,Characters,86 × 134 × 250 voxels,192,VXL,
-TECHPP,建筑,assets_3d/TECHPP.vxl,303490,2949e3acd15b4c5754e9e949b705367e8e0f0404b380073416b5d60f86d5772e,Buildings,96 × 96 × 94 voxels,96,VXL,
 TERROR,人物,assets_3d/TERROR.vxl,1055557,e733a23f8a31890f7c3597aaca770ba459c06009b1af42568b8ea60252f7cb49,Characters,19 parts · 11.73 × 13.31 × 25.58 model units,192,CAST255 static,73 × 53 × 40 | 79 × 56 × 48 | 83 × 80 × 49 | 51 × 51 × 31 | 45 × 53 × 51 | 42 × 39 × 73 | 37 × 43 × 78 | 35 × 54 × 24 | 34 × 28 × 16 | 44 × 46 × 66 | 32 × 33 × 51 | 22 × 24 × 23 | 42 × 39 × 73 | 37 × 43 × 78 | 35 × 54 × 24 | 34 × 28 × 16 | 44 × 46 × 66 | 32 × 33 × 51 | 22 × 24 × 23
 TESLA,建筑,assets_3d/TESLA.vxl,67417,c9887cdc38c07a0ef9998cb766ffb3da0f987bf59ea60fd188f6b64ceda16f55,Buildings,43 × 43 × 96 voxels,96,VXL,
 TESLA_SOURCE,署名,assets_3d/TESLA_SOURCE.md,1426,5e3e990336c7b4e99ae26e42ce609cf073e814e1fd4af91d11c8152f70dcd4a8,Credits,,,,

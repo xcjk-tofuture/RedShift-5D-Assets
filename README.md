@@ -9,11 +9,11 @@
 
 | 分类 / Category | 模型组 / Groups | 文件 / Files |
 | --- | ---: | ---: |
-| 建筑及部件 / Buildings and parts | 323 | 455 |
+| 建筑及部件 / Buildings and parts | 311 | 443 |
 | 树木 / Trees | 36 | 64 |
 | 矿物 / Minerals | 34 | 772 |
 | 人物 / Characters | 52 | 54 |
-| 合计 / Total | 445 | 1,345 |
+| 合计 / Total | 433 | 1,333 |
 
 ### 浏览与使用
 
