@@ -1,5 +1,13 @@
 # RedShift-5D Assets · 红移 5D 模型库
 
+> **EA has not endorsed and does not support this product.**<br>
+> This project is not endorsed by or affiliated with EA or its licensors.<br>
+> 本项目由社区独立维护，与 EA 及其授权方无隶属关系。EA 未认可或支持本项目。
+
+本库为红移 5D（RedShift-5D）制作和整理，供《红色警戒 2：尤里的复仇》社区进行非商业 MOD 开发参考与技术交流。 原游戏及第三方素材的权利归各自权利人所有。复用前请核对单项许可。[使用条款与侵权反馈](LICENSE.md#zh)
+
+This unofficial collection was created and curated for RedShift-5D as a reference for noncommercial mod development and technical exchange in the Red Alert 2: Yuri’s Revenge community. Game and third-party assets remain subject to their respective rights and licenses. [Terms and rights reports](LICENSE.md#en)
+
 [中文](#zh) · [English](#en) · [游戏 / Game](https://github.com/xcjk-tofuture/RedShift-5D) · [模型索引 / Viewer](index.html) · [清单 / CSV](index.csv) · [署名与使用条款 / Terms](LICENSE.md)
 
 <p align="center">

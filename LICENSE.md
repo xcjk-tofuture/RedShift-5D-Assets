@@ -1,12 +1,24 @@
 # 红移 5D 模型使用与署名条款
 # RedShift-5D model use and attribution terms
 
+> **EA has not endorsed and does not support this product.**<br>
+> This project is not endorsed by or affiliated with EA or its licensors.<br>
+> 本项目由社区独立维护，与 EA 及其授权方无隶属关系。EA 未认可或支持本项目。
+
 [中文](#zh) · [English](#en) · [游戏 / Game](https://github.com/xcjk-tofuture/RedShift-5D) · [模型库 / Models](https://github.com/xcjk-tofuture/RedShift-5D-Assets)
 
 <a id="zh"></a>
 ## 中文
 
-本库为 **红移 5D（RedShift-5D）** 制作和整理，服务于游戏中的建筑、人物、植被与矿物展示。
+本库为红移 5D（RedShift-5D）制作和整理，供《红色警戒 2：尤里的复仇》社区进行非商业 MOD 开发参考与技术交流。 本库由社区独立维护。
+
+原游戏角色、建筑设计、美术及商标的相关权利归 Electronic Arts 或相应权利人所有。项目仅在有权许可的范围内授权使用自己的贡献。公开下载不代表已获准改编、商用或再分发原游戏或第三方素材。
+
+[《命令与征服》系列 MOD 指南](https://www.ea.com/games/command-and-conquer/news/modding-faq) · [EA 内容政策](https://help.ea.com/en/articles/security-and-rules/ea-content-policy/)
+
+### 侵权与署名反馈
+
+如发现涉嫌侵权、来源标注错误或遗漏署名，请通过 [GitHub Issues](https://github.com/xcjk-tofuture/RedShift-5D-Assets/issues) 联系维护者，附上文件路径或链接及简要说明。我们会尽快核实，确认侵权后及时删除相关内容，并补正错误或遗漏的署名。请勿在公开留言中提交个人隐私信息。
 
 ### 使用与署名
 
@@ -30,7 +42,15 @@
 <a id="en"></a>
 ## English
 
-This collection was created and curated for **RedShift-5D (红移 5D)**. It supplies static buildings, characters, trees and minerals for the game.
+This unofficial collection was created and curated for RedShift-5D as a reference for noncommercial mod development and technical exchange in the Red Alert 2: Yuri’s Revenge community.
+
+Electronic Arts and the respective rights holders retain their rights in the original characters, building designs, artwork and trademarks. The project can license only contributions it has the right to license. Public access alone grants no permission to adapt, commercialize or redistribute game or third-party assets.
+
+[Command & Conquer modding guidelines](https://www.ea.com/games/command-and-conquer/news/modding-faq) · [EA content policy](https://help.ea.com/en/articles/security-and-rules/ea-content-policy/)
+
+### Copyright and attribution reports
+
+For copyright or attribution concerns, [contact the maintainers](https://github.com/xcjk-tofuture/RedShift-5D-Assets/issues) with the file path or URL and a brief explanation. We will investigate promptly, remove material confirmed to infringe rights and correct missing or inaccurate credits. Please keep private information out of public issues.
 
 ### Use and credit
 
