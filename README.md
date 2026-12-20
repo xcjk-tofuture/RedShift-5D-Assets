@@ -9,11 +9,11 @@
 
 | 分类 / Category | 模型组 / Groups | 文件 / Files |
 | --- | ---: | ---: |
-| 建筑及部件 / Buildings and parts | 311 | 443 |
+| 建筑及部件 / Buildings and parts | 310 | 444 |
 | 树木 / Trees | 36 | 64 |
 | 矿物 / Minerals | 34 | 772 |
 | 人物 / Characters | 50 | 52 |
-| 合计 / Total | 431 | 1,331 |
+| 合计 / Total | 430 | 1,332 |
 
 ### 浏览与使用
 
@@ -27,6 +27,7 @@
 人物取自 1.0.0 完整资源包中游戏优先使用的准备或待机姿势。美国大兵和重装大兵另保留部署形态。网页按同一份文件生成预览，详情列出游戏来源。SEAL 与 GHOST 共用海豹突击队模型，CTECH 与 CIV3 共用同一外观。可用原编号搜索。
 
 - 奴隶、恐怖分子、尤里复制人、尤里 X 等 10 个 CAST255 角色将准备姿势的部件变换写入静态 VXL。未收录动作序列或 HVA。各阵营工程师共用 `YENGINEER`。
+- 纽约世贸中心统一使用单塔。`CANWY05` 适配 4×4，`CANEWY05` 适配 2×2，两种占地均有进驻外观。覆盖旧包时请先移除旧文件 `assets_3d/CANEWY05.glb`，避免它优先加载。
 - `TREE01` 至 `TREE36` 按原版地形 ID 索引。有雪地模型时使用对应的 `_SNO` 文件。矿物根据品种、储量和地形分组。
 - 静态库只能补充游戏资源。使用完整动画包的玩家请保留原来的资源路径，避免覆盖动作与校准文件。
 
@@ -47,6 +48,7 @@
 Characters use the ready or idle pose selected by the 1.0.0 full pack. G.I. and Guardian G.I. also have deployed variants. Previews come from the same files as downloads. Each detail panel shows the runtime source. SEAL shares GHOST and CTECH shares CIV3. Search either ID to find the model.
 
 - Ten CAST255 characters, including Slave, Terrorist, Yuri Clone and Yuri Prime, store their ready-pose transforms in static VXL files. No animation sequences or HVA files are included. All engineers use `YENGINEER`.
+- New York uses one tower per placement. `CANWY05` covers 4×4 cells and `CANEWY05` covers 2×2. Both include garrison overlays. Remove the legacy `assets_3d/CANEWY05.glb` before updating an older installation because GLB takes precedence.
 - Trees follow the original terrain IDs from `TREE01` through `TREE36`. Snow variants carry the `_SNO` suffix. Mineral variants represent different types, growth levels and terrain.
 - Keep the existing asset path if you have the full animation pack. This static collection alone cannot supply animations or calibrations.
 
