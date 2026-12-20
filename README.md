@@ -18,7 +18,7 @@
 ### 浏览与使用
 
 1. 解压仓库，用新版浏览器打开 **index.html**。网页在本地运行，GitHub 文件页仅显示源码。
-2. 输入「奴隶」或 `SLAV`，点开卡片，拖动旋转、滚轮缩放。切换文件可查看同组的其他形态、部件或雪地版本。
+2. 输入「奴隶」或 `SLAV`，点开卡片，拖动旋转、滚轮缩放。切换文件可查看同组的其他形态、部件或雪地版本。在页面底部点击页码，或输入页码按回车直达。
 3. **网页为压缩预览，实际精度以打开原模型文件为准。** 人物预览最长边上限为 192 格，其他模型为 128 格。更小的原生网格保留原尺寸。单部件 VXL 显示文件网格，多部件 VXL 显示静态包围盒并可展开各部件网格，GLB 显示原始坐标系的包围盒。三轴依次为 X、Y、Z。
 4. 复用前先查看[使用与署名条款](LICENSE.md)。详情页可复制署名、文件路径和 SHA-256。欢迎在作品说明中附上游戏主页。
 
@@ -36,7 +36,7 @@
 ### Browse and use
 
 1. Download and extract the repository. Open **index.html** in a current browser and choose **English**. The viewer runs offline. GitHub only displays the source.
-2. Search for a name such as “Slave” or the ID `SLAV`. Open a card, drag to rotate and scroll to zoom. Choose a file to switch parts, states or terrain variants.
+2. Search for a name such as “Slave” or the ID `SLAV`. Open a card, drag to rotate and scroll to zoom. Choose a file to switch parts, states or terrain variants. Click a page number in the footer or type one and press Enter.
 3. **Previews are compressed. Open the source model to judge full detail.** The longest preview axis is capped at 192 voxels for characters and 128 for other models. Smaller native grids retain their resolution. Dimensions are X × Y × Z. Single-part VXLs show their grid. Multipart VXLs show assembled bounds and expandable per-part grids. GLBs show bounds in original model units.
 4. Read the [usage and attribution terms](LICENSE.md) before reuse. Copy a credit line, file path or SHA-256 from the detail panel. Links to the game are appreciated.
 

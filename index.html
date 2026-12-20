@@ -11,11 +11,18 @@ header{background:#1c2023;color:white}main,.wrap{max-width:1510px;padding:0 5%;m
 .card .meta{padding-bottom:7px}.measure{display:block;text-wrap:pretty;padding:0 14px 13px;color:#495258;font-size:12px;line-height:1.55;overflow-wrap:anywhere}.file i{display:block;font:12px/1.65 system-ui;color:#51565b;margin-top:3px}.detail{grid-template-columns:54% 46%}dialog{width:min(1190px,94vw)}.detail .stage{min-height:530px}#dims{font-size:13px;line-height:1.6;padding-top:6px;color:#41494c}#dims details{margin-top:6px}summary{cursor:pointer}#dims div{max-height:112px;overflow:auto;font:12px/1.6 Consolas,monospace}#list{margin:12px 0}#desc{font-weight:500;color:#a6321d}.file{padding:10px}.file b{font-size:11px}#more{display:flex;justify-content:space-between;gap:10px;margin:16px 0;color:#60696f;font-size:13px}#more a{border-bottom:1px solid #abb2b8}#credit{font-size:12px}.stats b{white-space:nowrap}.tabs{gap:20px}
 @media(max-width:880px){.wrap{gap:9px}.wrap a{font-size:12px}.measure{padding:0 9px 10px;font-size:11px}.detail .stage{min-height:260px}.stats{gap:15px}.tabs{gap:3px;font-size:13px}.stats b{font-size:18px}.logo{font-size:17px}.intro p{max-width:96%}.info{padding:15px}.file{font-size:11px}.file i{font-size:11px}.wrap .repo{display:none}.tabs{overflow-x:auto}#more{flex-wrap:wrap}.stats span{font-size:11px}}
 </style>
-<header><div class="wrap"><div class="logo"><i></i>RedShift-5D</div><span>MODEL LIBRARY &nbsp; / &nbsp; 1.0.0</span><a href="index.csv" download>下载索引 CSV ↓</a><a id="lang" href="?lang=en">English</a></div></header>
+<style>
+footer,#pages,#jump,.arrows{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px}
+footer{gap:13px}footer button,#target{padding:0 11px;height:36px;min-width:36px;font-size:13px}
+footer button:not(:disabled):hover{border-color:var(--red);color:var(--red)}
+#pages [aria-current]{background:var(--red);color:white;border-color:var(--red)}
+#pages [aria-current]:hover{color:white}#target{width:65px;text-align:center;padding:2px}#jump{color:#565d61}
+@media(max-width:740px){#pages{width:100%;order:-1;gap:5px}#pages button{padding:0 6px;min-width:30px}footer{gap:10px}#jump{width:100%}.arrows{gap:5px}footer button{padding:0 9px}}
+</style><header><div class="wrap"><div class="logo"><i></i>RedShift-5D</div><span>MODEL LIBRARY &nbsp; / &nbsp; 1.0.0</span><a href="index.csv" download>下载索引 CSV ↓</a><a id="lang" href="?lang=en">English</a></div></header>
 <main><section class="intro"><div><h1>三维模型索引</h1><p>压缩预览版 · 实际精度以打开原模型文件为准</p></div><div class="stats" id="stats"></div></section>
 <div id="more"><span>为 <a href="https://github.com/xcjk-tofuture/RedShift-5D">红移 5D / RedShift-5D ↗</a> 制作与整理</span><a href="LICENSE.md">模型使用与署名</a></div>
 <div class="tools"><nav class="tabs" id="tabs"></nav><div class="filters"><input type="search" id="search" placeholder="搜索名称、代码或文件路径" aria-label="搜索模型"><select id="sort" aria-label="排序"><option>推荐顺序</option><option>代码 A–Z</option><option>体积从大到小</option><option>文件数从多到少</option></select></div></div>
-<div id="count" aria-live="polite"></div><div class="grid" id="grid"></div><div id="empty" hidden>没有匹配的模型<br><button id="reset">清空筛选</button></div><footer><button id="prev">← 上一页</button><span class="mono" id="page"></span><button id="next">下一页 →</button></footer></main>
+<div id="count" aria-live="polite"></div><div class="grid" id="grid"></div><div id="empty" hidden>没有匹配的模型<br><button id="reset">清空筛选</button></div><footer><div class="arrows"><button id="first"></button><button id="prev">← 上一页</button></div><nav id="pages"></nav><div class="arrows"><button id="next">下一页 →</button><button id="last"></button></div><form id="jump" novalidate><label for="target" id="to"></label><input id="target" type="number" min="1" inputmode="numeric" required><span class="mono" id="page"></span><button type="submit" id="go"></button></form></footer></main>
 <dialog id="dlg"><button id="close" aria-label="关闭">×</button><div class="detail"><div class="stage"><canvas id="large"></canvas><div class="hint">拖动旋转 · 滚轮缩放</div></div><div class="info"><small id="cat"></small><h2 id="title"></h2><p id="desc"></p><section id="dims"></section><div id="list"></div><small>SHA-256</small><code id="sha"></code><div class="actions"><a id="file" download>下载文件 ↓</a><button id="copy">复制路径</button><button id="hash">复制校验值</button><button id="cite">复制署名</button></div><p id="credit"></p></div></div></dialog>
 <script>
 const $=id=>document.getElementById(id), sum=f=>f.reduce((a,r)=>a+r[1],0),size=b=>b<1048576?(b/1024).toFixed(1)+' KiB':(b/1048576).toFixed(1)+' MiB';
@@ -105,8 +112,7 @@ function show(go=1){
  const cmp=[null,(a,b)=>a.id.localeCompare(b.id),(a,b)=>b.total-a.total,(a,b)=>b.files.length-a.files.length][$('sort').selectedIndex];if(cmp)rows.sort(cmp);
  $('tabs').innerHTML=cats.map((s,i)=>'<button class="'+(i===cat?'on':'')+'" aria-pressed="'+(i===cat)+'">'+kind(s)+'<small>'+(i?all.filter(m=>m.type===s).length:all.length)+'</small></button>').join('');
  Array.from($('tabs').children).forEach((el,i)=>el.onclick=()=>{cat=i;show()});
- let n=Math.ceil(rows.length/per);$('count').textContent=rows.length+tr(' 组 · ',' groups · ')+rows.reduce((s,m)=>s+m.files.length,0)+tr(' 个文件',' files');$('empty').hidden=rows.length>0;$('prev').parentElement.hidden=n<2;$('prev').parentElement.style.display=n<2?'none':'flex';
- $('prev').disabled=page<=1;$('next').disabled=page>=n;$('page').textContent=page+' / '+n;$('grid').replaceChildren();
+ let n=Math.ceil(rows.length/per);$('count').textContent=rows.length+tr(' 组 · ',' groups · ')+rows.reduce((s,m)=>s+m.files.length,0)+tr(' 个文件',' files');$('empty').hidden=rows.length>0;paginate(n);$('grid').replaceChildren();
  for(const m of rows.slice((page-1)*per,page*per)){
  let btn=document.createElement('button');btn.className='card';btn.innerHTML='<span class="stage"><canvas></canvas><small class="kind">'+kind(m.type)+'</small><small class="type">'+m.main[0].split('.').pop().toUpperCase()+'</small></span><span class="head"><strong>'+m.name+'</strong><em>↗</em></span><span class="meta"><small>'+m.id+'</small><span>'+m.files.length+tr(' 项 · ',' files · ')+size(m.total)+'</span></span><span class="measure">'+tr('原始尺寸　','Source · ')+dimensions(m.main)+'</span>';
  btn.onclick=()=>openModel(m);$('grid').appendChild(btn);paint(btn.querySelector('canvas'),m)
@@ -134,6 +140,26 @@ large.onpointermove=e=>{if(!large.hasPointerCapture(e.pointerId))return;angle+=(
 large.onwheel=e=>{e.preventDefault();zoom=Math.max(.55,Math.min(2.6,zoom-e.deltaY*.001));draw()};
 $('close').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 $('search').oninput=$('sort').onchange=()=>show();$('reset').onclick=()=>{cat=0;$('search').value='';show()};
-for(let step of [-1,1])$(step<0?'prev':'next').onclick=()=>{show(page+step);$('tabs').scrollIntoView()};
+const footer=$('prev').parentElement;
+$('first').textContent=tr('首页','First');$('last').textContent=tr('末页','Last');
+$('target').setAttribute('aria-label',tr('输入页码','Page number'));
+$('to').textContent=tr('跳至','Go to');$('go').textContent=tr('跳转','Go');
+$('first').onclick=()=>jump(1);$('last').onclick=()=>jump(totalPages);
+$('prev').onclick=()=>jump(page-1);$('next').onclick=()=>jump(page+1);
+$('jump').onsubmit=e=>{e.preventDefault();const v=$('target').valueAsNumber;if(Number.isFinite(v))jump(Math.trunc(v))};
+let totalPages=1;
+function jump(i){show(Math.min(totalPages,Math.max(1,i)));$('tabs').scrollIntoView({block:'start'})}
+function paginate(n){
+ totalPages=n;footer.hidden=n<2;footer.style.display=n<2?'none':'flex';
+ $('first').disabled=$('prev').disabled=page<=1;
+ $('last').disabled=$('next').disabled=page>=n;
+ $('target').max=n;$('target').value=page;$('page').textContent='/ '+n;
+ $('pages').replaceChildren();let last=0;
+ for(let i=1;i<=n;i++){
+  if(n>7&&i!==1&&i!==n&&Math.abs(i-page)>1&&!(page<4&&i<=5)&&!(page>n-3&&i>=n-4))continue;
+  if(i>last+1)$('pages').append('…');
+  const b=document.createElement('button');b.type='button';b.textContent=i;b.setAttribute('aria-label',tr('第 '+i+' 页','Page '+i));if(i===page)b.setAttribute('aria-current','page');b.onclick=()=>jump(i);$('pages').append(b);last=i
+ }
+}
 let timer;window.onresize=()=>{clearTimeout(timer);timer=setTimeout(()=>{if(dlg.open)draw();else show(page)},150)};show()
 </script></html>
