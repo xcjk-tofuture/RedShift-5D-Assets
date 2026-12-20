@@ -1,28 +1,58 @@
-# RedShift-5D · 三维静态模型库
+# RedShift-5D Assets · 红移 5D 模型库
 
-[项目代码](https://github.com/xcjk-tofuture/RedShift-5D) · [离线模型浏览页](index.html) · [文件清单与 SHA-256](index.csv)
+[中文](#zh) · [English](#en) · [游戏 / Game](https://github.com/xcjk-tofuture/RedShift-5D) · [模型索引 / Viewer](index.html) · [清单 / CSV](index.csv) · [署名与使用条款 / Terms](LICENSE.md)
 
-从仓库下载 ZIP 并解压，用新版 Chrome 或 Edge 双击打开 **index.html**。可按名称、代码或文件名检索，点击模型切换部件与版本，拖动旋转、滚轮缩放。网页内嵌由各模型采样生成的简化预览，离线可用。游戏内的调色板、阵营色、光照和组装效果可能不同。下载单个文件或查看署名时请保留原目录结构。
+<a id="zh"></a>
+## 为红移 5D 制作与整理
 
-| 类别 | 模型组 | 文件 |
+[红移 5D](https://github.com/xcjk-tofuture/RedShift-5D) 让指挥官负责基地运营，队友可以在同一场战斗里切进第一人称。这里收录的是战场中的静态模型。人物动作、第一人称装备、载具和原版游戏文件单独管理。
+
+| 分类 / Category | 模型组 / Groups | 文件 / Files |
 | --- | ---: | ---: |
-| 建筑及其部件 | 323 | 455 |
-| 树木 | 42 | 70 |
-| 矿物 | 34 | 772 |
-| 人物 | 54 | 56 |
-| 合计 | 453 | 1,353 |
+| 建筑及部件 / Buildings and parts | 323 | 455 |
+| 树木 / Trees | 36 | 64 |
+| 矿物 / Minerals | 34 | 772 |
+| 人物 / Characters | 52 | 54 |
+| 合计 / Total | 445 | 1,345 |
 
-人物只保留静态模型，含已部署形态。矿物含不同储量及雪地变体。清单另有两份署名文件。动作、第一人称装备、载具和完整游戏资源均单独管理。
+### 浏览与使用
 
-## 使用
+1. 解压仓库，用新版浏览器打开 **index.html**。网页在本地运行，GitHub 文件页仅显示源码。
+2. 输入「奴隶」或 `SLAV`，点开卡片，拖动旋转、滚轮缩放。切换文件可查看同组的其他形态、部件或雪地版本。
+3. **网页为压缩预览，实际精度以打开原模型文件为准。** 人物预览最长边上限为 192 格，其他模型为 128 格。更小的原生网格保留原尺寸。单部件 VXL 显示文件网格，多部件 VXL 显示静态包围盒并可展开各部件网格，GLB 显示原始坐标系的包围盒。三轴依次为 X、Y、Z。
+4. 复用前先查看[使用与署名条款](LICENSE.md)。详情页可复制署名、文件路径和 SHA-256。欢迎在作品说明中附上游戏主页。
 
-将客户端 config.toml 中的 assets_3d_dir 指向本仓库的根目录，保留 assets_3d 和 assets_3d_parts 两个子目录。已有完整资源包的玩家请继续使用原包，以保留人物动作与第一人称模型。
+### 模型与游戏的对应关系
+
+- 奴隶、恐怖分子、尤里复制人、尤里 X 等 10 个 CAST255 角色将准备姿势的部件变换写入静态 VXL。未收录动作序列或 HVA。各阵营工程师共用 `YENGINEER`。
+- `TREE01` 至 `TREE36` 按原版地形 ID 索引。有雪地模型时使用对应的 `_SNO` 文件。矿物根据品种、储量和地形分组。
+- 静态库只能补充游戏资源。使用完整动画包的玩家请保留原来的资源路径，避免覆盖动作与校准文件。
+
+<a id="en"></a>
+## Created and curated for RedShift-5D
+
+[RedShift-5D](https://github.com/xcjk-tofuture/RedShift-5D) lets one player manage the base while teammates take direct control of units in the same battle. This collection contains static world models. Animations, first-person gear, vehicles and original game files are managed separately.
+
+### Browse and use
+
+1. Download and extract the repository. Open **index.html** in a current browser and choose **English**. The viewer runs offline. GitHub only displays the source.
+2. Search for a name such as “Slave” or the ID `SLAV`. Open a card, drag to rotate and scroll to zoom. Choose a file to switch parts, states or terrain variants.
+3. **Previews are compressed. Open the source model to judge full detail.** The longest preview axis is capped at 192 voxels for characters and 128 for other models. Smaller native grids retain their resolution. Dimensions are X × Y × Z. Single-part VXLs show their grid. Multipart VXLs show assembled bounds and expandable per-part grids. GLBs show bounds in original model units.
+4. Read the [usage and attribution terms](LICENSE.md) before reuse. Copy a credit line, file path or SHA-256 from the detail panel. Links to the game are appreciated.
+
+### Matching the game
+
+- Ten CAST255 characters, including Slave, Terrorist, Yuri Clone and Yuri Prime, store their ready-pose transforms in static VXL files. No animation sequences or HVA files are included. All engineers use `YENGINEER`.
+- Trees follow the original terrain IDs from `TREE01` through `TREE36`. Snow variants carry the `_SNO` suffix. Mineral variants represent different types, growth levels and terrain.
+- Keep the existing asset path if you have the full animation pack. This static collection alone cannot supply animations or calibrations.
+
+## 路径配置 / Example configuration
+
+将路径指向包含两个资源子目录的根目录。 / Point to the parent of both asset folders.
 
 ```toml
 [paths]
 assets_3d_dir = "D:/Games/RedShift-5D-Assets"
 ```
 
-## 来源和使用范围
-
-当前仓库用于私有整理与核对。项目源代码的许可不会自动覆盖这些模型。保留 [磁暴线圈署名及 CC BY-NC-SA 4.0 说明](assets_3d/TESLA_SOURCE.md) 和 [磁能反应炉原始制作记录](assets_3d/NAPOWR_SOURCE.md)。历史记录中涉及的中间文件与版本参数仅供追溯。其他模型的来源和再分发权限仍待逐项确认。
+[磁暴线圈 / Tesla Coil](assets_3d/TESLA_SOURCE.md) · [磁能反应炉 / Tesla Reactor](assets_3d/NAPOWR_SOURCE.md)

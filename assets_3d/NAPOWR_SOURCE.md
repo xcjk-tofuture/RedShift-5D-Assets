@@ -18,3 +18,11 @@
 | 同比例、底边居中的轮廓对照 | 旧版约 59%，本版约 82% |
 
 轮廓数据来自离线渲染。以原版 NGPOWR.SHP 的健康建成帧为参照。保留中央实体球体，不把 NGPOWR_A 的电弧烘进静态资产。
+
+## English attribution and historical build notes
+
+**Red Alert 2 Russia Power Plant** by **TraianDumbrava**. The [artist's page](https://sketchfab.com/3d-models/red-alert-2-russia-power-plant-8215323a171d49a38d1b11f61f60333d) and archive list Creative Commons Attribution. The source GLB came from [Objaverse 1.0](https://objaverse.allenai.org/docs/objaverse-1.0/).
+
+The original VERA20K prototype loaded NAPOWR.vxl from assets_3d after restart. A static GLB contained embedded textures. The conversion removed the shadow plane, preserved the sphere, side assemblies and base, aligned the bottom to the ground with Y up, and fitted the object proportionally into a 3 × 2 footprint. Two base-color maps were reduced to 128 pixels with nearest sampling and slightly brighter shadows.
+
+Historical measurements include 4,836 triangles, a 3.00 × 1.29 × 1.28 cell bounding box, a 48 × 21 × 21 voxel grid, 222 team-color voxels and 12,268 equivalent visible triangles. The bottom-aligned silhouette overlap with the completed, undamaged NGPOWR.SHP frame went from roughly 59% to 82%. The sphere is solid and NGPOWR_A arcs are excluded. These measurements describe the prototype. Check the index for the current file.
